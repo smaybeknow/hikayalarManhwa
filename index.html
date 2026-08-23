@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="kk" data-theme="day">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f1e7" />
+  <meta name="description" content="Балалар мен жастарға арналған исламдық және ғибратты манхва хикаялар әлемі." />
+  <title>Нұрлы Хикая — манхва хикаялар әлемі</title>
+  <script>
+    // Theme flash болмауы үшін сақталған режимді CSS жүктелмей тұрып қолданамыз.
+    try {
+      const savedTheme = JSON.parse(localStorage.getItem('nurly:theme') || '"day"');
+      if (savedTheme === 'night' || savedTheme === 'day') document.documentElement.dataset.theme = savedTheme;
+    } catch {}
+  </script>
+  <link rel="preload" href="./styles.css" as="style" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient-layer" aria-hidden="true">
+    <span class="star star-a">✦</span><span class="star star-b">·</span><span class="star star-c">✧</span><span class="star star-d">·</span>
+    <span class="star star-e">✦</span><span class="star star-f">✧</span><span class="star star-g">·</span><span class="star star-h">✦</span>
+    <span class="glow-particle particle-a"></span><span class="glow-particle particle-b"></span><span class="glow-particle particle-c"></span><span class="glow-particle particle-d"></span>
+    <span class="cloud cloud-a"></span><span class="cloud cloud-b"></span><span class="cloud cloud-c"></span>
+    <span class="butterfly"><i class="wing wing-left"></i><i class="wing wing-right"></i><i class="butterfly-body"></i></span>
+  </div>
+
+  <a class="skip-link" href="#main">Негізгі мазмұнға өту</a>
+  <div id="app"></div>
+  <noscript>Бұл сайттың интерактивті бөліктері үшін JavaScript қосулы болуы керек.</noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
